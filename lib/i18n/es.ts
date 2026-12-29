@@ -494,6 +494,10 @@ const es: MessageCatalogue = {
     "Conecta una billetera para ver los contratos que registraste.",
   "registry.loadingEntries": "Cargando entradas del registro…",
   "registry.noActiveContracts": "No hay contratos activos de {category}.",
+  "registry.noActiveContractsTagged":
+    "No hay contratos activos de {category} etiquetados \u00ab{tag}\u00bb.",
+  "registry.noContractsTagged":
+    "No hay contratos activos etiquetados \u00ab{tag}\u00bb.",
   "registry.noContractsYet": "Todavía no hay contratos registrados.",
   "registry.couldNotReach": "No se pudo acceder al contrato del registro.",
   "registry.dataUnavailable": "Los datos del registro no están disponibles temporalmente.",

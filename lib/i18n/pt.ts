@@ -492,6 +492,10 @@ const pt: MessageCatalogue = {
   "registry.connectToSee": "Conecte uma carteira para ver os contratos que você registrou.",
   "registry.loadingEntries": "Carregando entradas do registro…",
   "registry.noActiveContracts": "Nenhum contrato ativo de {category}.",
+  "registry.noActiveContractsTagged":
+    "Nenhum contrato ativo de {category} com a etiqueta \u00ab{tag}\u00bb.",
+  "registry.noContractsTagged":
+    "Nenhum contrato ativo com a etiqueta \u00ab{tag}\u00bb.",
   "registry.noContractsYet": "Nenhum contrato registrado ainda.",
   "registry.couldNotReach": "Não foi possível acessar o contrato do registro.",
   "registry.dataUnavailable": "Os dados do registro estão temporariamente indisponíveis.",

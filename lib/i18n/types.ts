@@ -434,6 +434,8 @@ export interface MessageCatalogue {
   "registry.connectToSee": string;
   "registry.loadingEntries": string;
   "registry.noActiveContracts": string;
+  "registry.noActiveContractsTagged": string;
+  "registry.noContractsTagged": string;
   "registry.noContractsYet": string;
   "registry.couldNotReach": string;
   "registry.dataUnavailable": string;

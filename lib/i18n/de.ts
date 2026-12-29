@@ -498,6 +498,10 @@ const de: MessageCatalogue = {
     "Verbinden Sie ein Wallet, um die von Ihnen registrierten Verträge zu sehen.",
   "registry.loadingEntries": "Registry-Einträge werden geladen\u2026",
   "registry.noActiveContracts": "Keine aktiven {category}-Verträge.",
+  "registry.noActiveContractsTagged":
+    "Keine aktiven {category}-Verträge mit Tag \u201e{tag}\u201c.",
+  "registry.noContractsTagged":
+    "Keine aktiven Verträge mit Tag \u201e{tag}\u201c.",
   "registry.noContractsYet": "Noch keine Verträge registriert.",
   "registry.couldNotReach": "Registry-Vertrag konnte nicht erreicht werden.",
   "registry.dataUnavailable": "Registry-Daten sind vorübergehend nicht verfügbar.",

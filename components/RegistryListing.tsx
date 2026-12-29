@@ -115,7 +115,6 @@ export default async function RegistryListing({
             ? t("registry.noActiveContractsTagged", {
                 category: t(CATEGORY_MESSAGE_KEYS[category]),
                 tag: activeTag,
-                defaultValue: `No active ${t(CATEGORY_MESSAGE_KEYS[category])} contracts tagged “${activeTag}”.`,
               })
             : category
               ? t("registry.noActiveContracts", {
@@ -124,7 +123,6 @@ export default async function RegistryListing({
               : activeTag
                 ? t("registry.noContractsTagged", {
                     tag: activeTag,
-                    defaultValue: `No active contracts tagged “${activeTag}”.`,
                   })
                 : t("registry.noContractsYet")}
         </p>

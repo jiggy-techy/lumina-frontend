@@ -489,6 +489,9 @@ const en: MessageCatalogue = {
     "Connect a wallet to see the contracts you registered.",
   "registry.loadingEntries": "Loading registry entries\u2026",
   "registry.noActiveContracts": "No active {category} contracts.",
+  "registry.noActiveContractsTagged":
+    "No active {category} contracts tagged \u201c{tag}\u201d.",
+  "registry.noContractsTagged": "No active contracts tagged \u201c{tag}\u201d.",
   "registry.noContractsYet": "No contracts registered yet.",
   "registry.couldNotReach": "Couldn't reach the registry contract.",
   "registry.dataUnavailable": "Registry data is temporarily unavailable.",

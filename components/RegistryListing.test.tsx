@@ -100,7 +100,19 @@ describe("RegistryListing", () => {
     render(await RegistryListing({ category: null, tag: "oracle" }));
 
     expect(screen.queryByTestId("registry-list")).toBeNull();
-    expect(screen.getByText(/no active contracts tagged/i)).toBeTruthy();
+    expect(screen.getByText("No active contracts tagged \u201coracle\u201d.")).toBeTruthy();
+  });
+
+  it("shows a combined category and tag empty message", async () => {
+    getRegistryProfiles.mockResolvedValue([
+      { ...profile("Alpha", ["DeFi"]), tags: ["dex"] },
+    ]);
+    render(await RegistryListing({ category: "Gaming", tag: "dex" }));
+
+    expect(screen.queryByTestId("registry-list")).toBeNull();
+    expect(
+      screen.getByText("No active Gaming contracts tagged \u201cdex\u201d."),
+    ).toBeTruthy();
   });
 
   it("shows an error state when the data fetch fails", async () => {
@@ -116,7 +128,7 @@ describe("RegistryListing", () => {
   it("translates the filter labels, category names and empty state", async () => {
     cookieMap.set("lumina-locale", "de");
     getRegistryProfiles.mockResolvedValue([]);
-    render(await RegistryListing({ category: "Gaming" }));
+    render(await RegistryListing({ category: "Gaming", tag: null }));
 
     expect(
       screen.getByRole("navigation", { name: "Nach Kategorie filtern" }),
